@@ -1,0 +1,33 @@
+{
+  "description": "Synthetic arithmetic examples with explicit assumptions, not forecasts or financial advice.",
+  "examples": [
+    {
+      "id": "annual-compounding",
+      "kind": "compound",
+      "principal": "1000.00",
+      "annual_rate": "0.05",
+      "periods_per_year": 1,
+      "years": 2,
+      "contributions": "0.00",
+      "expected_balance": "1102.50"
+    },
+    {
+      "id": "quarterly-compounding",
+      "kind": "compound",
+      "principal": "1000.00",
+      "annual_rate": "0.04",
+      "periods_per_year": 4,
+      "years": 1,
+      "contributions": "0.00",
+      "expected_balance": "1040.60"
+    },
+    {
+      "id": "flat-dividend-income",
+      "kind": "dividend",
+      "portfolio_value": "10000.00",
+      "assumed_annual_yield": "0.04",
+      "expected_annual_income": "400.00",
+      "expected_average_monthly_income": "33.33"
+    }
+  ]
+}

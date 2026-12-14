@@ -1,0 +1,72 @@
+{
+  "name": "Feature suggestion",
+  "description": "Suggest a product or directory improvement.",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Use synthetic examples. Do not include passwords, tokens, private URLs, customer files or personal information. Security reports need a private channel; see SECURITY.md."
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "product",
+      "attributes": {
+        "label": "Product or area",
+        "options": [
+          "AI No Filter",
+          "Arcana",
+          "BestQR",
+          "BestUTM",
+          "CompoundInterestCalc",
+          "CoreCRMHub",
+          "DividendCalc.org",
+          "FastInvoicePDF",
+          "Fog FM",
+          "Huegrove",
+          "Mokivo",
+          "PlayOpal",
+          "Puko.si",
+          "shorturl.la",
+          "tapit.im",
+          "Ticklora",
+          "Toolvemi",
+          "Directory / shared resource"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "page",
+      "attributes": {
+        "label": "Affected page or resource",
+        "description": "A public URL or a path inside this directory."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "details",
+      "attributes": {
+        "label": "What problem would this solve?",
+        "description": "Explain the task and why the current workflow is insufficient."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "evidence",
+      "attributes": {
+        "label": "Evidence or reproduction",
+        "description": "Public references, a synthetic input or browser details when relevant."
+      }
+    }
+  ]
+}

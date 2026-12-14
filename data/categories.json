@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ai",
+    "name": "Browser AI",
+    "description": "Explore speech, vision and language models with your own inputs. Device capabilities and model limitations matter as much as the result."
+  },
+  {
+    "id": "media",
+    "name": "Media and creator tools",
+    "description": "Prepare images, video and audio for sharing or publishing. Each product documents its own input, export and processing constraints."
+  },
+  {
+    "id": "reflection",
+    "name": "Reflection and symbolic traditions",
+    "description": "Explore interpretive readings and reference material for tarot, numerology, runes and I Ching. These resources support reflection and entertainment, not factual prediction."
+  },
+  {
+    "id": "qr",
+    "name": "QR and print tools",
+    "description": "Create QR codes and prepare the printed materials around them. Readability depends on content density, contrast, size and the final printing conditions."
+  },
+  {
+    "id": "design",
+    "name": "Design and color",
+    "description": "Choose colors, test visual combinations and create usable design assets. Explore a palette or a printable layout, then inspect the result in its intended context."
+  },
+  {
+    "id": "marketing",
+    "name": "Marketing and analytics",
+    "description": "Prepare campaign links, inspect reporting inputs and organize destinations. Tools that generate parameters are distinct from systems that collect visits or clicks."
+  },
+  {
+    "id": "finance",
+    "name": "Financial calculators",
+    "description": "Explore hypothetical savings, investing, borrowing and income scenarios. These calculators explain assumptions and arithmetic; outputs are estimates rather than financial advice or guaranteed returns."
+  },
+  {
+    "id": "business",
+    "name": "Business and CRM",
+    "description": "Understand customer workflows and prepare business documents or data. Demonstration systems, persistent business records and downloadable documents have different capabilities and are identified separately."
+  },
+  {
+    "id": "entertainment",
+    "name": "Games and listening",
+    "description": "Play a browser game or choose a listening experience. Account requirements, saved progress, connectivity and permitted content use depend on the product."
+  },
+  {
+    "id": "education",
+    "name": "Printables and learning",
+    "description": "Create printable practice sheets, writing materials and activities. Preview the generated pages, choose paper dimensions and check settings before printing."
+  },
+  {
+    "id": "productivity",
+    "name": "Planning and personal pages",
+    "description": "Work out a schedule, make a printable plan or present your links in one place. These products support everyday organization with different storage and account models."
+  },
+  {
+    "id": "developer",
+    "name": "Browser and developer utilities",
+    "description": "Inspect text, files, identifiers and technical formats with focused tools. Read each operation's units, encoding and processing constraints before using its output."
+  }
+]
