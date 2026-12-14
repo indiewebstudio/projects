@@ -1,3 +1,5 @@
+![Indie Web Studio — independent web tools and digital products](assets/indie-web-studio-banner.png)
+
 # Indie Web Studio
 
 Independent web products for creative work, business, learning and everyday tasks. This repository brings together product guides, practical resources and a structured directory published by Indie Web Studio.

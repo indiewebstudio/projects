@@ -98,8 +98,9 @@ def validate():
             continue
         mdcount += 1
         lines = text.splitlines()
-        if not lines or not lines[0].startswith('# '):
-            errors.append(relative + ': missing level-one title')
+        opening = next((line for line in lines if line.strip() and not re.fullmatch(r'!\[[^\]\n]*\]\([^\)\n]+\)', line)), '')
+        if not opening.startswith('# '):
+            errors.append(relative + ': missing level-one title after optional cover image')
         if sum(bool(re.match(r'^# ', l)) for l in lines) != 1:
             errors.append(relative + ': expected one level-one title')
         if not text.endswith('\n'):

@@ -44,7 +44,7 @@ def render():
             evidence.append(f"- Repository `{source['repository']}`, revision `{source['revision']}`: " + ', '.join('`' + f + '`' for f in source['files']) + '.')
         body += ['## Review evidence\n\n' + '\n'.join(evidence) + '\n\n' + p['review']['notes']]
         put(f"projects/{p['slug']}/README.md", '\n\n'.join(body))
-    root = ['# Indie Web Studio', 'Independent web products for creative work, business, learning and everyday tasks. This repository brings together product guides, practical resources and a structured directory published by Indie Web Studio.',
+    root = ['![Indie Web Studio — independent web tools and digital products](assets/indie-web-studio-banner.png)', '# Indie Web Studio', 'Independent web products for creative work, business, learning and everyday tasks. This repository brings together product guides, practical resources and a structured directory published by Indie Web Studio.',
             '**Review scope:** this edition documents selected products from their local source repositories. Inclusion does not certify that a deployment is live or that every feature has been tested. [Review method and findings](docs/research.md).',
             '## Product directory']
     for cat in cats:
